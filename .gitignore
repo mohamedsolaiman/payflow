@@ -24,4 +24,4 @@ dist-ssr
 *.sw?
 
 # vscode
-.vscode
+.vscode.original_dates.txt
